@@ -46,12 +46,15 @@ ENVIAR ORÇAMENTOS AO CLIENTE: O sistema enviará os custos da casa de repouso, 
 https://docs.google.com/spreadsheets/d/1a7dfjLxOr-q5Z8teFpLYJ9K_7YZ3CFFZiDGxPByU1pA/edit?usp=sharing
 
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+
 ![image](https://user-images.githubusercontent.com/85592905/224772186-ca51eeb5-998c-47c2-8061-14a229ff11af.png)
 
 Modelo de Domínio:
+
 ![image](https://user-images.githubusercontent.com/85592905/224772411-1cfdc83f-4516-4600-93f9-50255654d6b5.png)
 
 Prototipagem:
+
 ![image](https://user-images.githubusercontent.com/85592905/224772667-92a06d67-e511-4917-b5af-8eb03b7f3db6.png)
 
 
