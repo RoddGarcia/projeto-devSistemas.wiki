@@ -1,6 +1,6 @@
 Cenário de negócio / Concepção:
 1. O problema ou oportunidade percebida;
-	A oportunidade percebida pelo grupo foi a da necessidade da criação de um aplicativo que gerenciasse a estadia de idosos em casas de repouso. 
+	A oportunidade percebida pelo grupo foi a da necessidade da criação de um aplicativo que gerenciasse a estadia de idosos em casas de repouso. Os responsáveis teriam controle do aplicativo recebendo informações acerca da saúde de seus parentes.
 
 2. A razão ou justificativa para esta demanda;
 	Por motivos diversos, idosos passam a morar em asilos para receberem o cuidado dos profissionais de saúde. Muitos parentes acabam não tendo muitas oportunidades ou fácil deslocamento para visitá-los, por isso o aplicativo entrega o status da estadia e saúde do paciente. Os idosos receberão um relógio o qual registra suas atividades físicas no sistema.
@@ -20,25 +20,38 @@ Cenário de negócio / Concepção:
 
 Modelo de caso de uso:
 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
-Parentes - está relacionado com monitorar saúde, relatórios, alertas e observar informações.
-	Idosos -  está relacionado com fornecer feedback.
-	Casas de Repouso (funcionário) - Gerenciar informações sobre os pacientes, adequar os tratamentos e monitorar a saúde.
+	Clientes)
+Cadastrar ou logar no sistema;
+Verificar exames do residente;
+Entrar em contato com a casa de repouso;
+Consultar calendário de atividades;
+	Funcionário)
+Cadastrar ou logar no sistema;
+Gerencia informações sobre os pacientes;
+Entrar em contato com o cliente;
+Atualizar calendário de atividades;
+	Casa de Repouso (Empresa)) 
+Enviar orçamentos ao cliente;
 
 2. Descrever os casos de uso de forma resumida;
-Monitorar saúde: o sistema permite o monitoramento de atividades físicas, pressão arterial, glicose no sangue e qualidades do sono.
-	Gerenciar informações do residente: os funcionários da casa de repouso podem gerenciar as informações dos residentes, incluindo informações médicas, medicamentos prescritos, agendamento de consultas médicas e informações de contato para parentes e responsáveis.
-	Gerenciar alertas: o sistema deve permitir que os funcionários da casa de repouso definam alertas para indicar quando os níveis de saúde de um residente estão fora do normal, como uma leitura de pressão arterial elevada ou níveis de glicose no sangue elevados.
-	Gerar relatórios: os funcionários da casa de repouso podem gerar relatórios sobre o bem-estar geral dos residentes, incluindo o número de leituras de pressão arterial, níveis de glicose no sangue e outros indicadores de saúde.
-
-	Gerar Feedback: A cada semana o usuário recebe do sistema uma tela de feedback para retornar a experiência e a opinião sobre o sistema. Esse feedback também será utilizado pelo cliente.
+CADASTRAR OU LOGAR NO SISTEMA: O indivíduo deve escolher o tipo de login: Cliente ou Funcionário. O sistema será usado caso a pessoa possua cadastro no aplicativo, cadastro este que possui dados como e-mail, senha e código de hospedagem. 
+VERIFICAR EXAMES DO RESIDENTE: O usuário pode monitorar as atividades físicas, pressão arterial, glicose no sangue e qualidades do sono do hóspede.
+ENTRAR EM CONTATO COM A CASA DE REPOUSO: O usuário terá um chat para entrar em contato com o enfermeiro responsável pelo hóspede.
+CONSULTAR CALENDÁRIO DE ATIVIDADES: O usuário terá acesso às informações que serão postadas no calendário de atividades.
+GERENCIA INFORMAÇÕES SOBRE OS PACIENTES: O funcionário terá o poder de editar o relatório. Nele, os dados do hóspede poderão ser utilizados de acordo com os resultados dos exames.
+ATUALIZAR CALENDÁRIO DE ATIVIDADES: O funcionário pode alterar as informações de eventos que serão realizados no ano.
+ENVIAR ORÇAMENTOS AO CLIENTE: O sistema enviará os custos da casa de repouso, incluindo estadia, atividades, exames e outros.
 
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
-
-Monitorar a saúde: o sistema se divide em quatro pilares.
-	Monitorar atividade física: o sistema deve permitir o monitoramento da atividade física dos idosos, incluindo passos dados, distância percorrida e calorias queimadas.
-	Monitorar padrões de sono: o sistema deve permitir o monitoramento dos padrões de sono dos idosos, incluindo a duração do sono, a qualidade do sono e as horas de despertar.
-	Monitorar pressão arterial: o sistema deve permitir o monitoramento da pressão arterial dos idosos em intervalos regulares, registrando as leituras e alertando os funcionários da casa de repouso se a pressão arterial estiver fora do normal.
-	Monitorar nível de glicose no sangue: o sistema deve permitir o monitoramento do nível de glicose no sangue dos idosos, registrando as leituras e alertando os funcionários da casa de repouso se os níveis estiverem fora do normal.
+https://docs.google.com/spreadsheets/d/1a7dfjLxOr-q5Z8teFpLYJ9K_7YZ3CFFZiDGxPByU1pA/edit?usp=sharing
 
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
-![Use case diagram](https://user-images.githubusercontent.com/85592905/221365726-15c6e088-1fcb-44b6-a6e7-aad30c42b183.png)
+![image](https://user-images.githubusercontent.com/85592905/224772186-ca51eeb5-998c-47c2-8061-14a229ff11af.png)
+
+Modelo de Domínio:
+![image](https://user-images.githubusercontent.com/85592905/224772411-1cfdc83f-4516-4600-93f9-50255654d6b5.png)
+
+Prototipagem:
+![image](https://user-images.githubusercontent.com/85592905/224772667-92a06d67-e511-4917-b5af-8eb03b7f3db6.png)
+
+
