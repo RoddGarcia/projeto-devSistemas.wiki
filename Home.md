@@ -57,4 +57,74 @@ Prototipagem:
 
 ![image](https://user-images.githubusercontent.com/85592905/224772667-92a06d67-e511-4917-b5af-8eb03b7f3db6.png)
 
+# Levantamento e especificação de requisitos
+
+Funcional
+> Características
+O aplicativo deve permitir o cadastro dos responsáveis pelos idosos hospedados na casa de repouso.
+O aplicativo deve permitir o registro de informações médicas relevantes dos idosos.
+O aplicativo deve permitir o registro de horários de medicação dos idosos.
+O aplicativo deve permitir o registro de horários de alimentação dos idosos.
+O aplicativo deve permitir a visualização do histórico médico dos idosos.
+O aplicativo deve permitir a visualização de informações sobre a casa de repouso, como serviços oferecidos, horários de visita, etc.
+
+> Capacidades
+O aplicativo deve ser capaz de gerenciar informações de vários idosos simultaneamente.
+O aplicativo deve ser capaz de enviar notificações aos responsáveis sobre a saúde e atividades dos idosos.
+O aplicativo deve ser capaz de gerar relatórios sobre a saúde e atividades dos idosos.
+
+> Segurança
+Toda utilização requer autenticação do usuário para acessar informações sobre os idosos.
+Para usuários da gerência, a autenticação deve ser realizada utilizando um código gerado mensalmente como duplo fator de verificação.
+O aplicativo deve garantir a privacidade dos dados dos idosos e seus respectivos responsáveis.
+O aplicativo deve garantir a integridade dos dados, evitando a perda ou corrupção de informações.
+
+Usabilidade
+> Fatores Humanos
+O aplicativo deve ser fácil de usar para os responsáveis pelos idosos, independente de sua idade ou nível de conhecimento em tecnologia.
+O aplicativo deve ser intuitivo e ter uma interface simples e clara.
+Velocidade, praticidade e isenção de erros são importantes para o aplicativo, já que o aplicativo visa atualizar o responsável de acordo com as informações do idoso. As funções estarão organizadas de maneira clara no aplicativo.
+
+Confiabilidade
+> Frequência de falhas
+O aplicativo deve ser capaz de operar sem falhas por longos períodos de tempo, sem a necessidade de reinicialização ou manutenção frequente.
+O aplicativo deve ser capaz de lidar com uma grande quantidade de dados e usuários sem sobrecarregar o sistema e causar falhas.
+> Capacidade de recuperação
+O aplicativo deve ser capaz de se recuperar de falhas sem perda de dados ou interrupção prolongada do serviço através do armazenamento periódico em backup.
+> Previsibilidade
+O aplicativo deve ser capaz de lidar com diferentes condições e cenários de uso de forma consistente e confiável.
+O aplicativo deve ser confiável e manter as informações dos idosos e seus respectivos responsáveis seguras e privadas.
+O aplicativo deve estar disponível para acesso 24 horas por dia, 7 dias por semana.
+
+Desempenho
+O aplicativo deve ter um tempo de resposta rápido para que os responsáveis possam acessar as informações de seus parentes rapidamente.
+O aplicativo deve ser capaz de suportar um grande número de usuários simultâneos.
+Suporte
+O aplicativo fornece uma aba de feedback para o usuário entrar em contato com a casa de repouso.
+O aplicativo deve ser fácil de manter e atualizar.
+O aplicativo deve exibir um pop-up quando ocorrer algum bug para que o usuário envie o relatório a uma equipe de suporte.
+Não-funcional
+
+> Implementação
+O aplicativo deve ser projetado para operar dentro dos limites de recursos disponíveis, como memória e armazenamento.
+> Interface
+O aplicativo deve ser capaz de se integrar com sistemas de gerenciamento de exames ou financeiros, respeitando as limitações e protocolos de cada interface.
+> Operações
+O aplicativo deve ser capaz de gerenciar seus recursos e operações dentro do sistema operacional em que está instalado, como gerenciamento de processos e uso de recursos.
+> Empacotamento (não haverá? sei la)
+> Questões legais
+O aplicativo deve cumprir com as leis LGPD..
+
+
+Regra de Negócio
+
+Licenças e Certificações: A casa de repouso deve ter todas as licenças e certificações necessárias para operar, garantindo que esteja em conformidade com as leis e regulamentos locais.
+Admissão de Residentes: A casa de repouso deve ter políticas claras sobre quem é elegível para morar na casa, como requisitos de idade, saúde e situação financeira. A admissão também pode incluir entrevistas com os residentes e suas famílias para garantir que a casa de repouso possa fornecer o atendimento adequado.
+Cuidados de Saúde: A casa de repouso deve fornecer cuidados de saúde adequados, como assistência médica, medicação e serviços de enfermagem. É importante ter profissionais de saúde experientes e qualificados disponíveis para atender às necessidades dos residentes.
+Serviços e Atividades: A casa de repouso deve oferecer serviços e atividades adequados aos residentes, como transporte, recreação, terapia ocupacional e fisioterapia. Isso ajuda a garantir que os residentes possam manter um estilo de vida ativo e envolvente.
+Privacidade e Dignidade: A casa de repouso deve respeitar a privacidade e dignidade dos residentes, oferecendo quartos privativos e espaços comuns confortáveis e limpos. Os residentes devem ser tratados com respeito e dignidade em todas as interações.
+
+
+Comunicação com Famílias: A casa de repouso deve ter uma política clara de comunicação com as famílias dos residentes, fornecendo atualizações regulares sobre a saúde e o bem-estar dos residentes. As famílias também devem ter a oportunidade de fornecer feedback e fazer perguntas sobre a operação da casa.
+Segurança: A casa de repouso deve ter medidas adequadas de segurança para proteger os residentes e as instalações, incluindo equipamentos de segurança, sistemas de alarme e protocolos de emergência.
 
