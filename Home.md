@@ -59,7 +59,7 @@ Prototipagem:
 
 # Levantamento e especificação de requisitos
 
-Funcional
+## Funcional
 > Características
 * O aplicativo deve permitir o cadastro dos responsáveis pelos idosos hospedados na casa de repouso.
 * O aplicativo deve permitir o registro de informações médicas relevantes dos idosos.
@@ -79,13 +79,13 @@ Funcional
 * O aplicativo deve garantir a privacidade dos dados dos idosos e seus respectivos responsáveis.
 * O aplicativo deve garantir a integridade dos dados, evitando a perda ou corrupção de informações.
 
-Usabilidade
+## Usabilidade
 > Fatores Humanos
 * O aplicativo deve ser fácil de usar para os responsáveis pelos idosos, independente de sua idade ou nível de conhecimento em tecnologia.
 * O aplicativo deve ser intuitivo e ter uma interface simples e clara.
 * Velocidade, praticidade e isenção de erros são importantes para o aplicativo, já que o aplicativo visa atualizar o responsável de acordo com as informações do idoso. As funções estarão organizadas de maneira clara no aplicativo.
 
-Confiabilidade
+## Confiabilidade
 > Frequência de falhas
 * O aplicativo deve ser capaz de operar sem falhas por longos períodos de tempo, sem a necessidade de reinicialização ou manutenção frequente.
 * O aplicativo deve ser capaz de lidar com uma grande quantidade de dados e usuários sem sobrecarregar o sistema e causar falhas.
@@ -96,10 +96,10 @@ Confiabilidade
 * O aplicativo deve ser confiável e manter as informações dos idosos e seus respectivos responsáveis seguras e privadas.
 * O aplicativo deve estar disponível para acesso 24 horas por dia, 7 dias por semana.
 
-Desempenho
+## Desempenho
 * O aplicativo deve ter um tempo de resposta rápido para que os responsáveis possam acessar as informações de seus parentes rapidamente.
 * O aplicativo deve ser capaz de suportar um grande número de usuários simultâneos.
-Suporte
+## Suporte
 * O aplicativo fornece uma aba de feedback para o usuário entrar em contato com a casa de repouso.
 * O aplicativo deve ser fácil de manter e atualizar.
 * O aplicativo deve exibir um pop-up quando ocorrer algum bug para que o usuário envie o relatório a uma equipe de suporte.
@@ -115,7 +115,7 @@ Não-funcional
 O aplicativo deve cumprir com as obrigações da LGPD.
 
 
-Regra de Negócio
+## Regra de Negócio
 
 Licenças e Certificações: A casa de repouso deve ter todas as licenças e certificações necessárias para operar, garantindo que esteja em conformidade com as leis e regulamentos locais.
 
@@ -128,5 +128,6 @@ Serviços e Atividades: A casa de repouso deve oferecer serviços e atividades a
 Privacidade e Dignidade: A casa de repouso deve respeitar a privacidade e dignidade dos residentes, oferecendo quartos privativos e espaços comuns confortáveis e limpos. Os residentes devem ser tratados com respeito e dignidade em todas as interações.
 
 Comunicação com Famílias: A casa de repouso deve ter uma política clara de comunicação com as famílias dos residentes, fornecendo atualizações regulares sobre a saúde e o bem-estar dos residentes. As famílias também devem ter a oportunidade de fornecer feedback e fazer perguntas sobre a operação da casa.
+
 Segurança: A casa de repouso deve ter medidas adequadas de segurança para proteger os residentes e as instalações, incluindo equipamentos de segurança, sistemas de alarme e protocolos de emergência.
 
