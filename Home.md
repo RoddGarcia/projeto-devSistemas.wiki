@@ -1,4 +1,4 @@
-# Cenário de negócio / Concepção:
+# Cenário de negócio / Concepção
 1. O problema ou oportunidade percebida;
 	A oportunidade percebida pelo grupo foi a da necessidade da criação de um aplicativo que gerenciasse a estadia de idosos em casas de repouso. Os responsáveis teriam controle do aplicativo recebendo informações acerca da saúde de seus parentes.
 
@@ -18,7 +18,7 @@
 3 - Monitoramento e relatórios durante todo o acompanhamento do usuário;
 4 - Feedback de clientes e usuários sobre o funcionamento do sistema.	
 
-# Modelo de caso de uso:
+# Modelo de caso de uso
 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
 	Clientes)
 Cadastrar ou logar no sistema;
