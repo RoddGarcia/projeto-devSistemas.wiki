@@ -117,17 +117,17 @@ O aplicativo deve cumprir com as obrigações da LGPD.
 
 ## Regra de Negócio
 
-Licenças e Certificações: A casa de repouso deve ter todas as licenças e certificações necessárias para operar, garantindo que esteja em conformidade com as leis e regulamentos locais.
+* Licenças e Certificações: A casa de repouso deve ter todas as licenças e certificações necessárias para operar, garantindo que esteja em conformidade com as leis e regulamentos locais.
 
-Admissão de Residentes: A casa de repouso deve ter políticas claras sobre quem é elegível para morar na casa, como requisitos de idade, saúde e situação financeira. A admissão também pode incluir entrevistas com os residentes e suas famílias para garantir que a casa de repouso possa fornecer o atendimento adequado.
+* Admissão de Residentes: A casa de repouso deve ter políticas claras sobre quem é elegível para morar na casa, como requisitos de idade, saúde e situação financeira. A admissão também pode incluir entrevistas com os residentes e suas famílias para garantir que a casa de repouso possa fornecer o atendimento adequado.
 
-Cuidados de Saúde: A casa de repouso deve fornecer cuidados de saúde adequados, como assistência médica, medicação e serviços de enfermagem. É importante ter profissionais de saúde experientes e qualificados disponíveis para atender às necessidades dos residentes.
+* Cuidados de Saúde: A casa de repouso deve fornecer cuidados de saúde adequados, como assistência médica, medicação e serviços de enfermagem. É importante ter profissionais de saúde experientes e qualificados disponíveis para atender às necessidades dos residentes.
 
-Serviços e Atividades: A casa de repouso deve oferecer serviços e atividades adequados aos residentes, como transporte, recreação, terapia ocupacional e fisioterapia. Isso ajuda a garantir que os residentes possam manter um estilo de vida ativo e envolvente.
+* Serviços e Atividades: A casa de repouso deve oferecer serviços e atividades adequados aos residentes, como transporte, recreação, terapia ocupacional e fisioterapia. Isso ajuda a garantir que os residentes possam manter um estilo de vida ativo e envolvente.
 
-Privacidade e Dignidade: A casa de repouso deve respeitar a privacidade e dignidade dos residentes, oferecendo quartos privativos e espaços comuns confortáveis e limpos. Os residentes devem ser tratados com respeito e dignidade em todas as interações.
+* Privacidade e Dignidade: A casa de repouso deve respeitar a privacidade e dignidade dos residentes, oferecendo quartos privativos e espaços comuns confortáveis e limpos. Os residentes devem ser tratados com respeito e dignidade em todas as interações.
 
-Comunicação com Famílias: A casa de repouso deve ter uma política clara de comunicação com as famílias dos residentes, fornecendo atualizações regulares sobre a saúde e o bem-estar dos residentes. As famílias também devem ter a oportunidade de fornecer feedback e fazer perguntas sobre a operação da casa.
+* Comunicação com Famílias: A casa de repouso deve ter uma política clara de comunicação com as famílias dos residentes, fornecendo atualizações regulares sobre a saúde e o bem-estar dos residentes. As famílias também devem ter a oportunidade de fornecer feedback e fazer perguntas sobre a operação da casa.
 
-Segurança: A casa de repouso deve ter medidas adequadas de segurança para proteger os residentes e as instalações, incluindo equipamentos de segurança, sistemas de alarme e protocolos de emergência.
+* Segurança: A casa de repouso deve ter medidas adequadas de segurança para proteger os residentes e as instalações, incluindo equipamentos de segurança, sistemas de alarme e protocolos de emergência.
 
