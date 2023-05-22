@@ -139,3 +139,17 @@ Os padrões GRASP são necessários para a construção de aplicações de baixo
 
 
 ![Diagrama de Sequência - GRASP](https://user-images.githubusercontent.com/85592905/236964445-be9c26d8-0e17-4a59-94ae-bab318594dd2.png)
+
+# Modularização
+
+![image](https://github.com/RoddGarcia/projeto-devSistemas/assets/85592905/5cbda637-780c-43f8-9944-f641902dcbde)
+
+O projeto de modularização proposto acima foi baseado nos princípios SOLID e busca suprir todas as necessidades do sistema para a casa de repouso. Em primeira notação, foi utilizado o princípio da inversão de dependência, que prioriza as dependências em abstrações, não objetos concretos. Também frisamos a importância dos outros princípios, mas destacamos mais dois em especial, o princípio de única responsabilidade e o princípio de aberto/fechado, pois levamos em consideração futuras modificações ao sistema e tentamos projetá-lo da maneira mais "modularizada" possível, possibilitando grande versatilidade na manutenção e atualização do código.
+
+Descrevendo o projeto em si, a maneira mais fácil de analisá-lo é "de baixo para cima". Começamos com o componente SGBD, que representa nossa base de dados relacional, onde se armazenará tudo de importante ao sistema, e fornece conexão da interface a 3 outros componentes, GerenciadorContas, Orçamento e GerenciadorPacientes. 
+
+O GerenciadorContas representa a interface que gerenciará as contas, dados e senhas dos usuários/clientes, e fornece conexão para dois outros componentes, o Interface Login/Cadastro e Pagamento, ou seja, as partes que envolvem mudanças nas contas ou "status" dos usuários estão separadas do componente que retém estas informações, protegendo-as de qualquer mudança feita nestes outros componentes.
+
+Já o componente orçamento diz respeito às informações financeiras dos clientes e da instituição. Além de requisitar integração com o SGBD, requisita conexão com o componente Pagamento, sendo ligado indiretamente, mas de forma natural, aos próprios clientes. Ao separar o pagamento da estrutura financeira em si, podemos organizar o código sem perder a ligação do cliente com a instituição, e a manutenção desta área tão sensível é grandemente facilitada.
+
+Por último, temos o componente GerenciadorPacientes, que diz respeito aos hóspedes da casa de repouso, gerenciando as informações referentes a condição de saúde dos pacientes, seus exames feitos e a fazer, os dados e documentos de cada um, etc. Este componente fornece conexão ao componente GerenciadorEventos, que age como um calendário e aloca cada hóspede para uma atividade. Juntos, estes dois componentes formam grande parte da interface de usuário, e cada alteração na estrutura destes componentes pode ser feita de maneira indepêndente e não afetará outras partes do sistema.
