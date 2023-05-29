@@ -153,3 +153,7 @@ O GerenciadorContas representa a interface que gerenciará as contas, dados e se
 Já o componente orçamento diz respeito às informações financeiras dos clientes e da instituição. Além de requisitar integração com o SGBD, requisita conexão com o componente Pagamento, sendo ligado indiretamente, mas de forma natural, aos próprios clientes. Ao separar o pagamento da estrutura financeira em si, podemos organizar o código sem perder a ligação do cliente com a instituição, e a manutenção desta área tão sensível é grandemente facilitada.
 
 Por último, temos o componente GerenciadorPacientes, que diz respeito aos hóspedes da casa de repouso, gerenciando as informações referentes a condição de saúde dos pacientes, seus exames feitos e a fazer, os dados e documentos de cada um, etc. Este componente fornece conexão ao componente GerenciadorEventos, que age como um calendário e aloca cada hóspede para uma atividade. Juntos, estes dois componentes formam grande parte da interface de usuário, e cada alteração na estrutura destes componentes pode ser feita de maneira indepêndente e não afetará outras partes do sistema.
+
+#Arquitetura do sistema
+
+![apresentacaoaplicacao](https://github.com/RoddGarcia/projeto-devSistemas/assets/85592905/e2d43efa-ca44-42a7-9d9e-2b4866eaca70)
